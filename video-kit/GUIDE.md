@@ -6,6 +6,7 @@ Published so far (add a line after each upload; never repeat a topic):
 - 2026-12-24 | Meta Muse | https://youtube.com/shorts/06AKmvOGl2k | videos/2026-12-24-muse.mp4
 - 2026-12-24 | Higgsfield (affiliate) | https://youtube.com/shorts/krVpe1CoWxI | videos/2026-12-24-higgsfield.mp4 | scenes in video-kit/example-higgsfield
 - 2026-12-26 | Suno v6.1 | https://youtube.com/shorts/ucmvKUX_YZY | videos/2026-12-26-suno.mp4 | scenes in video-kit/example-suno
+- 2026-12-28 | Ideogram Layerize | https://youtube.com/shorts/WAopbMvReHc | videos/2026-12-28-ideogram-layerize.mp4 | scenes in video-kit/example-layerize
 
 ## Make a video (1080x1920, 30 fps, 30 to 45 seconds)
 1. Copy `video-kit` to a work folder. The files there are the finished Muse video: a worked example, not a fill-in template.
